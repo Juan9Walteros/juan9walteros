@@ -23,6 +23,46 @@ jobs:
             dist/github-snake.svg?color_snake=#2E86C1
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#2E86C1
 
+      - name: Agregar los meses encima
+        run: |
+          python3 - dist/github-snake.svg dist/github-snake-dark.svg <<'PY'
+          import datetime as dt
+          import re
+          import sys
+
+          MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
+
+          for path in sys.argv[1:]:
+              svg = open(path, encoding="utf-8").read()
+              xs = sorted({int(x) for x in re.findall(r'<rect class="c[^"]*" x="(\d+)"', svg)})
+              if not xs or "id=\"meses\"" in svg:
+                  continue
+              color = "#8b949e" if "dark" in path else "#57606a"
+              hoy = dt.date.today()
+              domingo = hoy - dt.timedelta(days=(hoy.weekday() + 1) % 7)  # inicio de la semana actual
+              n = len(xs)
+              textos = []
+              ultimo = None
+              for i, x in enumerate(xs):
+                  inicio = domingo - dt.timedelta(weeks=n - 1 - i)
+                  mes = inicio.month if inicio.day <= 7 or i == 0 else None
+                  if i == 0 and inicio.day > 7:
+                      mes = None  # semana parcial al inicio: se omite para no encimar
+                  if mes and mes != ultimo:
+                      textos.append(f'<text x="{x}" y="-38">{MESES[mes - 1]}</text>')
+                      ultimo = mes
+              bloque = (f'<g id="meses" fill="{color}" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" '
+                        f'font-size="11">' + "".join(textos) + "</g>")
+              # Franja extra de 20 px arriba, para que los meses no se crucen con la serpiente
+              m = re.match(r'<svg viewBox="(-?[\d.]+) (-?[\d.]+) ([\d.]+) ([\d.]+)" width="([\d.]+)" height="([\d.]+)"', svg)
+              vx, vy, vw, vh, w, h = (float(v) for v in m.groups())
+              nuevo = f'<svg viewBox="{vx:g} {vy - 20:g} {vw:g} {vh + 20:g}" width="{w:g}" height="{h + 20:g}"'
+              svg = svg.replace(m.group(0), nuevo, 1)
+              svg = svg.replace("</style>", "</style>" + bloque, 1)
+              open(path, "w", encoding="utf-8").write(svg)
+              print(path, len(textos), "meses")
+          PY
+
       - name: Publicar en la rama output
         uses: crazy-max/ghaction-github-pages@v4
         with:
