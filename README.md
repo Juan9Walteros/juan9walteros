@@ -55,10 +55,6 @@
 ### 🐍 Mi actividad en GitHub
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/2E86C1/Juan9Walteros" alt="Calendario de contribuciones del último año, con meses" width="100%" />
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Juan9Walteros/juan9walteros/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Juan9Walteros/juan9walteros/output/github-snake.svg" />
