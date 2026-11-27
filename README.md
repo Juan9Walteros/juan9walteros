@@ -1,34 +1,59 @@
-
-<h1 align="center">Hi 👋, I'm Juan Walteros</h1>
-<h3 align="center">A passionate frontend developer from Colombia</h3>
-<img align="right" alt="Coding" width="400" src="https://miro.medium.com/v2/resize:fit:1400/1*VMmvImch6VU5pc2VktY1uw.gif">
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=juan9walteros&label=Profile%20views&color=0e75b6&style=flat" alt="juan9walteros" /> </p>
-
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
-
-- 🔭 I’m currently working on [ProyectoEconomico](https://github.com/Juan9Walteros/ProyectoEconomico.git)
-
-- 🌱 I’m currently learning **Next.JS, DevOps**
-
-- 👯 I’m looking to collaborate on [Parqueadero_integrador](https://github.com/Juan9Walteros/Parqueadero_integrador.git)
-
-- 💬 Ask me about **React, Python**
-
-- 📫 How to reach me **juan9walteros@gmail.com**
-
-- ⚡ Fun fact **I am very curious**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/jdwalteros" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="jdwalteros" height="30" width="40" /></a>
+<!-- Banner animado -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F4E79,100:2E86C1&height=210&section=header&text=Juan%20David%20Walteros&fontSize=44&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Desarrollador%20Full%20Stack%20%C2%B7%20Analista%20TIC&descSize=18&descAlignY=58" alt="Juan David Walteros, Desarrollador Full Stack" width="100%" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+<!-- Texto que se escribe solo -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1200&color=2E86C1&center=true&vCenter=true&width=680&lines=TypeScript+%C2%B7+React+%C2%B7+Next.js+%C2%B7+Node.js;Python+%2F+Django+%C2%B7+APIs+REST+%C2%B7+PostgreSQL;Docker+%C2%B7+Google+Cloud+%C2%B7+CI%2FCD+con+GitHub+Actions;Full+Stack+Developer+from+Colombia+%F0%9F%87%A8%F0%9F%87%B4" alt="TypeScript, React, Next.js, Node.js, Python, Django, PostgreSQL, Docker, Google Cloud" />
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=juan9walteros&show_icons=true&locale=en&layout=compact" alt="juan9walteros" /></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/jdwalteros"><img src="https://img.shields.io/badge/LinkedIn-jdwalteros-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:juan9walteros@gmail.com"><img src="https://img.shields.io/badge/Email-juan9walteros-1F4E79?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo" /></a>
+  <a href="https://sijac.tech"><img src="https://img.shields.io/badge/Demo-sijac.tech-2E86C1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Demo de SIJAC" /></a>
+  <img src="https://img.shields.io/badge/Facatativ%C3%A1%2C%20Colombia-H%C3%ADbrido%20%7C%20Remoto-555555?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Facatativá, Colombia. Híbrido o remoto" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=juan9walteros&show_icons=true&locale=en" alt="juan9walteros" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=juan9walteros&" alt="juan9walteros" /></p>
+### 👨‍💻 Sobre mí
+
+- **Desarrollador Full Stack** con casi dos años construyendo y operando aplicaciones web en producción.
+- Soy el **único desarrollador** de una empresa de logística: reemplacé el frontend heredado por uno nuevo en **Next.js, React y TypeScript** y amplié la **API REST de 60 a 118 endpoints**. La plataforma la usan **cerca de 80 personas**.
+- Construí **rastreo GPS en tiempo real** (Server-Sent Events + Google Maps), modo **offline-first** con IndexedDB y notificaciones por push, WhatsApp y correo.
+- Me encargo del despliegue con **Docker**, **CI/CD en GitHub Actions**, servicios de **Google Cloud** y observabilidad con **OpenTelemetry**, SigNoz y Sentry.
+- 🎓 Ingeniería de Sistemas y Computación (Universidad de Cundinamarca), **proyecto de grado aprobado**.
+- 🏅 **Oracle Cloud Infrastructure Foundations Associate** (100 %) · Scrum Fundamentals Certified.
+- 🌱 Ahora mismo: fortaleciendo mi **inglés**.
+
+### 🛠️ Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,express,py,django,java,spring&perline=11" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, Express, Python, Django, Java, Spring" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,docker,gcp,azure,firebase,linux,githubactions,git,github&perline=10" alt="PostgreSQL, MySQL, Docker, Google Cloud, Azure, Firebase, Linux, GitHub Actions, Git, GitHub" />
+</p>
+
+### 🚀 Proyectos destacados
+
+| Proyecto | Qué es | Tecnologías |
+|---|---|---|
+| **[SIJAC-Moyano](https://sijac.tech)** | Sistema de participación y elecciones para una Junta de Acción Comunal (proyecto de grado). Voto secreto y bitácora con cadena de hashes HMAC-SHA256; 163 pruebas automatizadas, 93,4 % de cobertura. | Python · Django · DRF · React · PostgreSQL · Azure |
+| **[Foro Hub](https://github.com/Juan9Walteros/forohub)** | API REST para un foro con CRUD, validaciones y autenticación JWT. | Java · Spring Boot 3 · Spring Data JPA · JWT |
+| **[Literalura](https://github.com/Juan9Walteros/literalura)** | Catálogo que consume una API pública de libros y guarda libros y autores en base de datos. | Java · Spring Boot · JPA |
+| **[Conversor de monedas](https://github.com/Juan9Walteros/currency-converter-oracle-one)** | Consumo de una API de tasas de cambio en tiempo real. | Java · JSON |
+
+> La plataforma logística que desarrollo en mi trabajo es privada, por eso no aparece aquí.
+
+### 📊 Lenguajes en mis repositorios públicos
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Juan9Walteros&layout=compact&langs_count=6&hide=css,html,blade,php,c%23&hide_border=true&bg_color=00000000&title_color=2E86C1&text_color=8B949E" alt="Lenguajes más usados en mis repositorios públicos" />
+</p>
+
+<!-- Pie animado -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=juan9walteros&label=Visitas&color=1F4E79&style=flat" alt="Visitas al perfil" />
+</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E86C1,100:1F4E79&height=110&section=footer" alt="" width="100%" />
