@@ -62,6 +62,10 @@
   </picture>
 </p>
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Juan9Walteros&locale=es&hide_border=true&background=00000000&ring=2E86C1&fire=2E86C1&currStreakLabel=2E86C1&sideLabels=2E86C1&currStreakNum=1F4E79&sideNums=1F4E79&dates=8B949E" alt="Total de contribuciones, racha actual y racha más larga" />
+</p>
+
 <!-- Pie animado -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=juan9walteros&label=Visitas&color=1F4E79&style=flat" alt="Visitas al perfil" />
