@@ -52,6 +52,16 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Juan9Walteros&layout=compact&langs_count=6&hide=css,html,blade,php,c%23&hide_border=true&bg_color=00000000&title_color=2E86C1&text_color=8B949E" alt="Lenguajes más usados en mis repositorios públicos" />
 </p>
 
+### 🐍 Mi actividad en GitHub
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Juan9Walteros/juan9walteros/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Juan9Walteros/juan9walteros/output/github-snake.svg" />
+    <img alt="Serpiente animada que recorre mi gráfica de contribuciones" src="https://raw.githubusercontent.com/Juan9Walteros/juan9walteros/output/github-snake.svg" />
+  </picture>
+</p>
+
 <!-- Pie animado -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=juan9walteros&label=Visitas&color=1F4E79&style=flat" alt="Visitas al perfil" />
